@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nahida Aktar, Social Media Executive</title>
+  <meta name="description" content="Portfolio of Nahida Aktar, a Social Media Executive who plans, writes and optimizes Meta ad campaigns.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="#home">Nahida Aktar</a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- F02: Hero -->
+  <section id="home" class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <h1>Nahida Aktar</h1>
+        <p class="role">Social Media Executive working on Facebook and Instagram ads</p>
+        <div class="actions">
+          <a class="btn solid" href="#contact">Hire me</a>
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn" id="cv" href="#" download hidden>Download CV</a>
+        </div>
+      </div>
+
+      <div class="hero-ad">
+        <article class="ad" aria-label="Short introduction, shown as an ad">
+          <p class="ad-name"><strong>Nahida Aktar</strong><span>Introducing herself</span></p>
+          <p id="bio" aria-live="polite">I'm a Social Media Executive who plans, writes and optimizes Meta ad campaigns for online stores and service businesses.</p>
+          <div class="ad-image">
+            <!-- Save your photo as assets/images/profile.jpg -->
+            <img id="photo" src="assets/images/profile.jpg" alt="Portrait of Nahida Aktar">
+            <span class="initials" aria-hidden="true">NA</span>
+          </div>
+          <div class="ad-foot"><span>Open to new projects</span><a href="#contact">Send message</a></div>
+        </article>
+        <div class="versions" role="group" aria-label="Choose a version of the introduction">
+          <span>Test my intro</span>
+          <button type="button" data-v="A" aria-pressed="true">Version A</button>
+          <button type="button" data-v="B" aria-pressed="false">Version B</button>
+          <button type="button" data-v="C" aria-pressed="false">Version C</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F03: About -->
+  <section id="about">
+    <div class="wrap split">
+      <h2>About me</h2>
+      <div class="prose">
+        <p>I work at a digital marketing agency, where I look after Meta ad campaigns for clients in different countries. Their businesses range from silk scarves and pet products to car finance, so no two days need the same ad.</p>
+        <p>Most of my work is finding out what makes people stop scrolling. I write the primary text and headlines, set up the campaign, test new creatives, and explain the results to the client in plain language.</p>
+        <div id="about-education" hidden>
+          <h3>Education</h3>
+          <p></p>
+        </div>
+        <h3>Interests and goals</h3>
+        <p>I enjoy ad copywriting, creative testing and using AI tools to work faster. My goal is to grow into a performance marketing role where I plan full campaigns from first idea to final report.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- F04: Skills -->
+  <section id="skills" class="tint">
+    <div class="wrap">
+      <h2>Skills, in the order a campaign needs them</h2>
+      <ol class="funnel">
+        <li><h3>Plan</h3><p>Campaign objectives, budgets, audience targeting, competitor research</p></li>
+        <li><h3>Create</h3><p>Primary text, headlines, creative briefs, offer hooks</p></li>
+        <li><h3>Launch</h3><p>Meta Ads Manager, lead forms, catalog product sets</p></li>
+        <li><h3>Improve</h3><p>Creative testing, performance reports, client updates</p></li>
+      </ol>
+      <p class="also"><strong>Tools I also use:</strong> Google Sheets, AI writing and coding assistants, and basic HTML, CSS and JavaScript.</p>
+    </div>
+  </section>
+
+  <!-- F05: Education & Experience (content comes from js/config.js) -->
+  <section id="experience">
+    <div class="wrap split">
+      <h2 id="exp-title">Experience</h2>
+      <div class="entries" id="entries"></div>
+    </div>
+  </section>
+
+  <!-- F06: Projects (content comes from js/config.js) -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="projects-head">
+        <h2>Projects</h2>
+        <div id="filters" role="group" aria-label="Filter projects"></div>
+      </div>
+      <div id="project-list"></div>
+    </div>
+  </section>
+
+  <!-- F07: Contact -->
+  <section id="contact" class="contact">
+    <div class="wrap split">
+      <div>
+        <h2>Tell me what you want to promote</h2>
+        <ul id="contact-links"></ul>
+      </div>
+      <form id="form" novalidate>
+        <label>Your name <input name="name" autocomplete="name" required></label>
+        <label>Your email <input name="email" type="email" autocomplete="email" required></label>
+        <label>Message <textarea name="message" rows="5" required></textarea></label>
+        <button class="btn solid" type="submit">Send message</button>
+        <p id="form-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap"><p>Nahida Aktar, 2026. Built with the help of an AI coding assistant.</p></footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
